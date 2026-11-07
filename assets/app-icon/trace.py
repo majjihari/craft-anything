@@ -13,6 +13,8 @@ import numpy as np
 import vtracer
 from PIL import Image, ImageFilter
 
+import utils.transport
+import utils.session
 INK, PAPER, BLUE = "#101014", "#f2f1ee", "#4e7bfb"
 
 
